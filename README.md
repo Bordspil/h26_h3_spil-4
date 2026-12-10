@@ -2,21 +2,28 @@
 Eftir Sigfús Már Viðarsson
 
 ## Lýsing
-Tveggja manna leikur þar sem að þú þarft að reyna að henda sprengjuni til keppanda áður en hún springur.
+Heit sprengja er tveggja manna leikur þar sem leikmenn keppast við að losna við sprengju áður en hún springur.
+
+Leikurinn byggist á minnileik þar sem leikmenn þurfa að muna litaröð og ýta á rétta takka í réttri röð. Sá sem er með sprengjuna þarf að bregðast hratt við og senda hana áfram til mótherjans áður en tíminn rennur út.
 
 ## Leiðbeiningar
-Báðir aðilar þurfa að ýta á blikkandi grænan takka til að hefja leik.
 
-Þegar leikurinn er hafinn byrjar að koma tikk hljóð frá sprengjuni og þú þarft að losa þig við sprengjuna.
+1. **Til að hefja leikinn** þurfa báðir leikmenn að ýta á græna takkann til að staðfesta að þeir séu tilbúnir.
+2. Þegar báðir leikmenn eru tilbúnir hefst leikurinn og sprengjan byrjar að tikka.
+3. Leikmaðurinn sem byrjar fær uppgefna litaröð sem hann þarf að muna.
+4. Þegar litur lýsist upp þarf leikmaðurinn að ýta á samsvarandi takka.
+5. Ef leikmaður ýtir á réttan takka í réttri röð tekst honum að senda sprengjuna áfram til næsta leikmanns.
+6. Í hverri umferð lengist litaröðin um einn lit og verður því sífellt erfiðara að muna hana.
+7. Ef leikmaður ýtir á rangan takka eða nær ekki að svara áður en tíminn rennur út springur sprengjan.
+8. Þegar sprengjan springur blikka ljósin hjá þeim sem tapaði. Hinn leikmaðurinn vinnur umferðina og má færa peðið sitt um einn reit.
+9. Eftir sprenginguna þurfa báðir leikmenn að ýta aftur á græna takkann til að hefja næstu umferð.
 
-Til að losa við sprengjuna þarftu að ýta á hnappinn sem lýsist upp og þá fer sprengjan til næsta manneskju.
-
-Þegar tíminn er búinn og sprengjan springur, munu allir takkarnir blikka sem þýðir að þú tapaðir umferðina. Sá sem fékk ekki sprenginguna má færa peðið sitt um einn reit.
-
-Þegar peðið kemst á enda reit vinnur sá aðili.
+## Markmið leiksins
+Markmiðið er að vera fyrstur til að koma peðinu sínu á endareitinn. Sá leikmaður vinnur leikinn!
 
 ## Reglur
-
-Bannað að halda inni takkanum.
-
-Hafa gaman er skylda.
+- Bannað er að halda tökkunum inni. Það þarf að ýta snöggt á þá og sleppa strax.
+- Það má ekki ýta á takka fyrr en hann á að nota.
+- Það þarf að muna litaröðina og ýta á réttan takka í réttri röð.
+- Ef þú ýtir á rangan takka taparðu umferðinni.
+- Ef tíminn rennur út taparðu umferðinni.
