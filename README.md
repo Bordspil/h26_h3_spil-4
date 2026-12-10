@@ -31,6 +31,15 @@ Markmiðið er að vera fyrstur til að koma peðinu sínu á endareitinn. Sá l
 ## Myndir
 
 ![](./1.jpg)
+![](./2.jpg)
+![](./3.jpg)
+![](./4.jpg)
+![](./5.jpg)
+![](./6.jpg)
+![](./7.jpg)
+![](./8.jpg)
+![](./9.jpg)
+
 
 # Myndband hvernig leikurinn virkar:
 https://youtube.com/shorts/3BCAI2dytIU?is=oC9oenA9qlQUH9T5
