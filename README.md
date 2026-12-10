@@ -27,3 +27,6 @@ Markmiðið er að vera fyrstur til að koma peðinu sínu á endareitinn. Sá l
 - Það þarf að muna litaröðina og ýta á réttan takka í réttri röð.
 - Ef þú ýtir á rangan takka taparðu umferðinni.
 - Ef tíminn rennur út taparðu umferðinni.
+
+# Myndband hvernig leikurinn virkar:
+https://youtube.com/shorts/3BCAI2dytIU?is=oC9oenA9qlQUH9T5
