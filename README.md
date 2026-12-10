@@ -28,5 +28,9 @@ Markmiðið er að vera fyrstur til að koma peðinu sínu á endareitinn. Sá l
 - Ef þú ýtir á rangan takka taparðu umferðinni.
 - Ef tíminn rennur út taparðu umferðinni.
 
+## Myndir
+
+![](./1.jpg)
+
 # Myndband hvernig leikurinn virkar:
 https://youtube.com/shorts/3BCAI2dytIU?is=oC9oenA9qlQUH9T5
