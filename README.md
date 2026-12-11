@@ -35,7 +35,7 @@ Byrjaði að teikna staðsettningu á led ljós og teikna reiti þar sem má bæ
 ![](./1.jpg)
 ### Mynd 2
 Síða bjó ég til teikningarnar við það sem ég ætla hafa með leikinn t.d. reitina, takkarnir, bomban og led ljósin.
-#----------------------------------------------------------------------------
+# ----------------------------------------------------------------------------
 ![](./2.jpg)
 ### Mynd 3 & 4
 Notaði ég Inskcape til þess að mæla og skrá staðsetningarnar út frá teikningunum.
