@@ -31,20 +31,16 @@ Markmiðið er að vera fyrstur til að koma peðinu sínu á endareitinn. Sá l
 ## Myndir
 ### Mynd 1
 Byrjaði að teikna staðsettningu á led ljós og teikna reiti þar sem má bæta hluti í (innan boxsins sem var teiknað )
-
 ![](./1.jpg)
 # -----------------------------------------------------------------------------
 
 ### Mynd 2
 Síða bjó ég til teikningarnar við það sem ég ætla hafa með leikinn t.d. reitina, takkarnir, bomban og led ljósin.
-# -----------------------------------------------------------------------------
-
 ![](./2.jpg)
 # -----------------------------------------------------------------------------
 
 ### Mynd 3 & 4
 Notaði ég Inskcape til þess að mæla og skrá staðsetningarnar út frá teikningunum.
-
 ![](./4.jpg)
 # -----------------------------------------------------------------------------
 
