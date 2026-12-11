@@ -34,16 +34,20 @@ Byrjaði að teikna staðsettningu á led ljós og teikna reiti þar sem má bæ
 
 ![](./1.jpg)
 # -----------------------------------------------------------------------------
+
 ### Mynd 2
 Síða bjó ég til teikningarnar við það sem ég ætla hafa með leikinn t.d. reitina, takkarnir, bomban og led ljósin.
-# -------------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
+
 ![](./2.jpg)
 # -----------------------------------------------------------------------------
+
 ### Mynd 3 & 4
 Notaði ég Inskcape til þess að mæla og skrá staðsetningarnar út frá teikningunum.
 
 ![](./4.jpg)
 # -----------------------------------------------------------------------------
+
 ### Mynd 5 & 6 & 7 & 8
 Byrjaði ég að fikta í fyrsta kóðan og prufukeyra hvort að tengingarnar voru ekki að virka og hvort að séu einhver snúru vandamál
 ![](./6.jpg)
@@ -51,11 +55,13 @@ Byrjaði ég að fikta í fyrsta kóðan og prufukeyra hvort að tengingarnar vo
 ![](./7.jpg)
 ![](./8.jpg)
 # -----------------------------------------------------------------------------
+
 ### Mynd 9
 Var bætt við segla fyrir peðin, síðan var líka bætt við hugmind að nota kringlóttan NeoPixel til að hafa í miðjuni þar sem sprengjan er svo að það lýsist upp.
 Hérna er myndin þar sem allt er tilbúið og á sínum stað.
 ![](./9.jpg)
 # -----------------------------------------------------------------------------
+
 
 # Myndband hvernig leikurinn virkar:
 https://youtube.com/shorts/3BCAI2dytIU?is=oC9oenA9qlQUH9T5
